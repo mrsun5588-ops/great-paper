@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الورقة الذهبية</title>
+<meta name="description" content="الورقة الذهبية — محرر نصوص بأزرار قابلة للسحب، يعمل دون إنترنت.">
+<meta name="theme-color" content="#2b3148">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="الورقة الذهبية">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <div id="top">
+    <h1>✨ الورقة الذهبية</h1>
+    <div id="btns"><button id="menuBtn" aria-label="القائمة" aria-expanded="false"><span class="mi">✦</span><span class="ml">القائمة</span></button><div id="menuPop" hidden><button id="trBtn">🎛️ الأزرار</button><button id="sndBtn">🔊 الصوت</button><button id="clrBtn">🗑️ مسح الكل</button><button id="noteBtn">📝 ورقة ملاحظات<span id="badge">0</span></button><button id="lvBtn">🏅 المستوى</button><button id="helpBtn">📖 التعليمات</button></div><button id="devBtn">🪄 تطوير</button><button id="cancelBtn" style="display:none">✖ إلغاء</button></div>
+  </div>
+  <div id="paper"><button id="backBtn" aria-label="الكتاب"><b>↩</b><small>الكتاب</small></button><div id="editor" contenteditable="true" spellcheck="false"></div></div>
+  <p id="hint">اكتب اسم الزر ثم مسافة فيتحول ⌨️ • اسحب الأزرار إلى النص • اضغط مرتين على أي زر لتغيير اسمه • ✏️ لتعديل أزرار الشريط • اكتب ثم مسافة: مهمة • مسودة • تنبيه • تاريخ • تحفيز • عنوان • خطة • ترتيب • خلفية • ستايل (ملكي/ناري/هادي/دفتر/نيون/عادي)</p>
+  <div id="tray"></div>
+  <div id="ctl"><button id="tl" aria-label="يسار">◀</button><input type="range" id="ts" min="0" max="1000" value="0" aria-label="تحريك الشريط"><button id="tr" aria-label="يمين">▶</button></div>
+  <div id="mv"><button id="mvp" aria-label="السابق">▶</button><input type="range" id="mvs" min="0" max="0" value="0" aria-label="تحريك النص المتطور"><button id="mvn" aria-label="التالي">◀</button><button id="mvx" aria-label="تم">✓</button></div>
+</div>
+<div id="book"><button id="ccBtn" type="button" aria-label="صانع محتوى" title="صانع محتوى">🎬</button><div id="bkTop"><h2>📖 كتاب الأوراق</h2><button id="bkClose" aria-label="إغلاق">✕</button></div><div id="bk"><button class="bkf" id="bkPrev" aria-label="السابق">▶</button><div id="bkwrap"><div id="spread"><div class="pg" id="pgA"></div><div class="pg" id="pgB"></div></div></div><button class="bkf" id="bkNext" aria-label="التالي">◀</button></div><div id="bkEdit" hidden><input maxlength="24" placeholder="اكتب اسم الورقة…"><button id="bkOk" type="button">✓</button><button id="bkNo" type="button">✕</button></div><p id="bkInfo"></p><p id="bkHint">✎ لتعديل اسم الشريط • اسحب بإصبعك أو استخدم الأسهم لقلب الصفحات</p></div>
+<div id="ov" hidden><div></div></div><div id="fan" hidden></div><div id="fly"></div>
+<!-- ===== تحديث: ضغطة مطوّلة • تراجع/تقديم • تصفح • شعارات • موسيقى ===== -->
+<!-- ===== حذف كلشي + حجم النص والكائنات ===== -->
+<!-- ===== تحديث: مشكلة • ماذا لو • تفاعلات الكلمات • مهامي • مكتبة الموسيقى ===== -->
+<div id="ccOv" role="dialog" aria-label="صانع المحتوى"><button id="ccX" type="button" aria-label="رجوع للورقة الذهبية">✕</button><iframe id="ccFrame" title="صانع المحتوى" allow="clipboard-write"></iframe></div>
+<!-- ===== تحديث: زر المهام الشفاف • الفواصل • لاين • الوسائط والمؤقت • وضع الكتابة ===== -->
+<!-- ===== تحديث: الفرشاة (5 أقلام × 5 خطوط + أشكال + طبقات + شفافية) ===== -->
+<!-- ===== تحديث: الخلفية (ألوان الورقة + أنماط) ===== -->
+<!-- ===== تحديث: سحب الصورة بالضغط المطوّل ===== -->
+<script src="./script.js"></script>
+</body>
+</html>
